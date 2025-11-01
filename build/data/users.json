@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@gmail.com",
+        "address": "Alice address",
+        "phone": "555-5555"
+    },
+    {
+        "id": 2,
+        "name": "sss",
+        "email": "sss",
+        "address": "ss",
+        "phone": "sss"
+    },
+    {
+        "id": 3,
+        "name": "Alice Example",
+        "email": "alice@example.com",
+        "address": "123 Example St, Testville",
+        "phone": "555-0101"
+    },
+    {
+        "id": 4,
+        "name": "Mohammad",
+        "email": "Mohammad@gmail.com",
+        "address": "(not provided)",
+        "phone": "90289424"
+    }
+]
