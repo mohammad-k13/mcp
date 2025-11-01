@@ -26,5 +26,33 @@
         "email": "Mohammad@gmail.com",
         "address": "(not provided)",
         "phone": "90289424"
+    },
+    {
+        "id": 5,
+        "name": "Mohammad2",
+        "email": "Mohammad@gmail.com2",
+        "address": "(not provided)2",
+        "phone": "902894242"
+    },
+    {
+        "id": 6,
+        "name": "Mohamamd",
+        "email": "mohamamd.kazemi@example.com",
+        "address": "42 Test Ave, San Francisco, CA",
+        "phone": "+1-415-555-0172"
+    },
+    {
+        "id": 7,
+        "firstName": "Eleanor",
+        "lastName": "Sullivan",
+        "email": "eleanor.sullivan@example.com",
+        "phone": "+1-415-555-7426",
+        "address": {
+            "street": "1287 Harborview Lane",
+            "city": "Riverton",
+            "state": "CA",
+            "postalCode": "94107",
+            "country": "USA"
+        }
     }
 ]

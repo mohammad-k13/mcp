@@ -1,16 +1,10 @@
 {
-      "servers": {
-            "text-mcp-video-server": {
-                  "type": "stdio",
-                  "command": "node",
-                  "args": ["build/server.js"],
-                  "cwd": "${workspaceFolder}",
-                  "dev": {
-                        "watch": "build/**/*.js",
-                        "debug": {
-                              "type": "node"
-                        }
-                  }
-            }
-      }
+	"servers": {
+		"my-mcp-server-8b265622": {
+			"type": "stdio",
+			"command": "node",
+			"args": ["build/server.js"]
+		}
+	},
+	"inputs": []
 }
