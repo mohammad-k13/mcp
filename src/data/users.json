@@ -40,19 +40,5 @@
     "email": "mohamamd.kazemi@example.com",
     "address": "42 Test Ave, San Francisco, CA",
     "phone": "+1-415-555-0172"
-  },
-  {
-    "id": 7,
-    "firstName": "Eleanor",
-    "lastName": "Sullivan",
-    "email": "eleanor.sullivan@example.com",
-    "phone": "+1-415-555-7426",
-    "address": {
-      "street": "1287 Harborview Lane",
-      "city": "Riverton",
-      "state": "CA",
-      "postalCode": "94107",
-      "country": "USA"
-    }
   }
 ]
